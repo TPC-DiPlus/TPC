@@ -1,6 +1,6 @@
 {
-  "versionCode": 821,
-  "versionName": "2.6.0",
+  "versionCode": 822,
+  "versionName": "2.6.1",
   "downloadUrl": "https://pan.quark.cn/s/95ca52dd4ae8?pwd=ZVmC",
   "changelog": "---部分功能需要用到车机端APP---\n1、手机端新增gonc双向代理模式。\n2、手机端新增车辆设置，可设置保养里程等。\n3、手机新增端远程控制车机屏幕功能。\n4、手机端新增车机文件管理功能。\n5、车机端新增高清推图模式。\n6、车机端新增TPC不在线推送补发功能。\n7、车机端修复TTS语言音色无法更换的问题。\n8、手机端修复3D界面剩余里程不显示的问题。\n9、TPC网页版集成到车机端。\n还更新了一些什么哦，我忘记了",
 
